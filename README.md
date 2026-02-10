@@ -16,6 +16,13 @@ Add inline JSDoc comments and module-level architecture docs to TypeScript and J
 git clone https://github.com/jeremyknows/generate-jsdoc.git ~/.claude/skills/generate-jsdoc
 ```
 
+### OpenClaw
+
+```bash
+cd ~/.openclaw/skills
+git clone https://github.com/jeremyknows/generate-jsdoc.git
+```
+
 ### Other Agents (Cursor, Windsurf, etc.)
 
 Clone the repo and point your agent's skill loader at the `SKILL.md` file:
